@@ -10,7 +10,8 @@
 		"typeProperties": {
 			"location": {
 				"type": "AzureBlobFSLocation",
-				"folderPath": "target/DynamicCopy",
+				"fileName": "DynamicCopy",
+				"folderPath": "target",
 				"fileSystem": "gen2container"
 			},
 			"columnDelimiter": ",",
