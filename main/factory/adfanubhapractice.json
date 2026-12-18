@@ -1,0 +1,16 @@
+{
+	"name": "adfanubhapractice",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "464b9b4d-24cb-489c-a031-a4cd8e262f9f",
+		"tenantId": "771d0e7d-5977-4013-8529-9cc73d1a72ed"
+	}
+}
