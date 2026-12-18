@@ -1,14 +1,13 @@
 {
-	"name": "pl_copy_all_files",
+	"name": "pl_wildcard_path",
 	"properties": {
 		"activities": [
 			{
-				"name": "Copy all Files",
-				"description": "This activity copies all csv files.",
+				"name": "Copy data1",
 				"type": "Copy",
 				"dependsOn": [],
 				"policy": {
-					"timeout": "0.6:00:00",
+					"timeout": "0.12:00:00",
 					"retry": 0,
 					"retryIntervalInSeconds": 30,
 					"secureOutput": false,
@@ -22,7 +21,7 @@
 							"type": "AzureBlobFSReadSettings",
 							"recursive": true,
 							"wildcardFolderPath": "source",
-							"wildcardFileName": "*.csv",
+							"wildcardFileName": "*csv",
 							"enablePartitionDiscovery": false
 						},
 						"formatSettings": {
@@ -32,8 +31,7 @@
 					"sink": {
 						"type": "DelimitedTextSink",
 						"storeSettings": {
-							"type": "AzureBlobFSWriteSettings",
-							"copyBehavior": "PreserveHierarchy"
+							"type": "AzureBlobFSWriteSettings"
 						},
 						"formatSettings": {
 							"type": "DelimitedTextWriteSettings",
@@ -53,13 +51,13 @@
 				},
 				"inputs": [
 					{
-						"referenceName": "ds_source_copy_all_files",
+						"referenceName": "DelimitedText1",
 						"type": "DatasetReference"
 					}
 				],
 				"outputs": [
 					{
-						"referenceName": "ds_target_copyallfiles_adls",
+						"referenceName": "ds_target_copyAllFiles",
 						"type": "DatasetReference"
 					}
 				]
