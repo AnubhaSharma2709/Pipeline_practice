@@ -5,8 +5,20 @@
 		"factoryName": {
 			"value": "adfanubhapractice"
 		},
+		"AzureSqlDatabase1_password": {
+			"value": ""
+		},
 		"ls_source_adls_gen2_accountKey": {
 			"value": ""
+		},
+		"AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "anubha.database.windows.net"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "anubha_db"
+		},
+		"AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "shalini"
 		},
 		"ls_source_adls_gen2_properties_typeProperties_url": {
 			"value": "https://adlsanubha.dfs.core.windows.net/"
